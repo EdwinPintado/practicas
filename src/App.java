@@ -9,75 +9,84 @@ public class App {
 
     public static void main(String[] args) throws Exception {
 
-        Car[] carros = makeCarsList();
 
         System.out.println("\nbubble Por nombres\n");
         BubbleSort printN = new BubbleSort();
-        printN.SortBubbleByName(carros);
-        for(Car car : carros){
+        Car[] carros0 = makeCarsList();
+        printN.SortBubbleByName(carros0);
+        for(Car car : carros0){
             System.out.println(car);
         }
 
         System.out.println("\nbubble Por anio\n");
         BubbleSort printA = new BubbleSort();
-        printA.SortBubbleByAge(carros);
-        for(Car car : carros){
+        Car[] carros1 = makeCarsList();
+        printA.SortBubbleByAge(carros1);
+        for(Car car : carros1){
             System.out.println(car);
         }
 
         System.out.println("\nbubbleAvz por nombre\n");
         BubbleSortAvz printNa = new BubbleSortAvz();
-        printNa.SortBubbleAvzByName(carros);
-        for(Car carS : carros){
+        Car[] carros2 = makeCarsList();
+        printNa.SortBubbleAvzByName(carros2);
+        for(Car carS : carros2){
             System.out.println(carS);
         }
         
         System.out.println("\nbubbleAvz por anio\n");
         BubbleSortAvz printAg = new BubbleSortAvz();
-        printAg.SortBubbleAvzByAge(carros);
-        for(Car carS : carros){
+        Car[] carros3 = makeCarsList();
+        printAg.SortBubbleAvzByAge(carros3);
+        for(Car carS : carros3){
             System.out.println(carS);
         }
 
         System.out.println("\nIncercion por nombre\n");
         IncertionSort printIn = new IncertionSort();
-        printIn.SortIncertionByName(carros);
-        for(Car car : carros){
+        Car[] carros4 = makeCarsList();
+        printIn.SortIncertionByName(carros4);
+        for(Car car : carros4){
             System.out.println(car);
         }
 
         System.out.println("\nIncercion por anio\n");
         IncertionSort printI = new IncertionSort();
-        printI.SortIncertionByAge(carros);
-        for(Car car : carros){
+        Car[] carros5 = makeCarsList();
+        printI.SortIncertionByAge(carros5);
+        for(Car car : carros5){
             System.out.println(car);
         }
 
         System.out.println("\nSelecion por nombre\n");
         SeleccionSort printSl = new SeleccionSort();
-        printSl.SortSleccionByName(carros);
-        for(Car cars : carros){
+        Car[] carros6 = makeCarsList();
+        printSl.SortSleccionByName(carros6);
+        for(Car cars : carros6){
             System.out.println(cars);
         }
 
         System.out.println("\nSelecion por anio\n");
         SeleccionSort printSa = new SeleccionSort();
-        printSa.SortSleccionByAge(carros);
-        for(Car cars : carros){
+        Car[] carros7 = makeCarsList();
+        printSa.SortSleccionByAge(carros7);
+        for(Car cars : carros7){
             System.out.println(cars);
         }
 
         System.out.println("\nShell por nombre\n");
         ShellSort printSn = new ShellSort();
-        printSn.SortShellByName(carros);
-        for(Car cars : carros){
+        Car[] carros8 = makeCarsList();
+        printSn.SortShellByName(carros8);
+        for(Car cars : carros8){
             System.out.println(cars);
         }
 
         System.out.println("\nShell por anio\n");
         ShellSort printShA = new ShellSort();
-        printShA.SortShellByAge(carros);
-        for (Car cars : carros){
+        Car[] carros9 = makeCarsList();
+        printShA.SortShellByAge(carros9);
+        for (Car cars : carros9){
             System.out.println(cars);
         }
     }
