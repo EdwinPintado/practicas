@@ -1,0 +1,31 @@
+package moldels;
+
+public class Car {
+    private String nombre; 
+    private int year;
+
+    public String getNombre() {
+        return nombre;
+    }
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+    public int getYear() {
+        return year;
+    }
+    public void setYear(int year) {
+        this.year = year;
+    }
+    public Car(String nombre, int year) {
+        this.nombre = nombre;
+        this.year = year;
+    }
+    @Override
+    public String toString() {
+        return "Car [nombre=" + nombre + ", year=" + year + "]";
+    }
+    
+    
+
+    
+}
